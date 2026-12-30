@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=210&section=header&text=CyAuth&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Secure%20Authentication%20with%20bcrypt%20%26%20TOTP%202FA&descAlignY=58&descSize=16" width="100%" alt="CyAuth Banner"/>
+<img src="docs/banner.svg" width="100%" alt="CyAuth Banner"/>
 
 <p>
   <strong>A full-stack authentication system built with Express 5, SQLite, bcryptjs, Helmet, HttpOnly sessions, and TOTP Two-Factor Authentication with QR code onboarding — paired with a React 19 + Vite frontend.</strong>
@@ -144,6 +144,6 @@ Distributed under the **MIT License**.
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
